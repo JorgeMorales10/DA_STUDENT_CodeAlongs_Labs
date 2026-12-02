@@ -329,7 +329,7 @@ def signups_for(records, member):
 def total_for(records, member):
     count = 0
     for record in signups_for(records, member):
-         count += sessions_in(record)
+            count += sessions_in(record)
 
     return count
     # This one should get its work done by calling the other two.
